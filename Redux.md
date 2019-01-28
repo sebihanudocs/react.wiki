@@ -16,4 +16,5 @@ Composing Selectors - A memoized selector can itself be an input-selector to ano
 https://github.com/toomuchdesign/re-reselect - lightweight wrapper around Reselect meant to enhance selectors with deeper memoization and cache management.
 
 > it is best to write your selectors in the same file as your reducer
+> Replace arrays by objects
 https://medium.freecodecamp.org/optimising-the-state-shape-of-your-react-app-with-redux-3a280e6ef436
