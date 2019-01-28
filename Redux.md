@@ -12,3 +12,5 @@ Reselect
 - provides a function **createSelector **for creating **memoized selectors**. createSelector takes an array of **input-selectors** and a **transform function** as its arguments.
 
 Composing Selectors - A memoized selector can itself be an input-selector to another memoized selector. 
+
+https://github.com/toomuchdesign/re-reselect
