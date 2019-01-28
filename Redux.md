@@ -13,4 +13,4 @@ Reselect
 
 Composing Selectors - A memoized selector can itself be an input-selector to another memoized selector. 
 
-https://github.com/toomuchdesign/re-reselect
+https://github.com/toomuchdesign/re-reselect - lightweight wrapper around Reselect meant to enhance selectors with deeper memoization and cache management.
