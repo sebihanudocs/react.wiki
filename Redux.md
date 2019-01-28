@@ -7,3 +7,8 @@ https://redux.js.org/recipes/computing-derived-data#sharing-selectors-across-mul
 
 https://blog.isquaredsoftware.com/2017/12/idiomatic-redux-using-reselect-selectors/
 > keep your store state minimal, and derive data from the state as needed.
+
+Reselect
+- provides a function **createSelector **for creating **memoized selectors**. createSelector takes an array of **input-selectors** and a **transform function** as its arguments.
+
+Composing Selectors - A memoized selector can itself be an input-selector to another memoized selector. 
